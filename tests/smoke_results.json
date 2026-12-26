@@ -1,0 +1,47 @@
+[
+  {
+    "seed": 7,
+    "start": {
+      "population": 49,
+      "animals": 292,
+      "settlements": 0
+    },
+    "end": {
+      "tick": 120,
+      "population": 42,
+      "animals": 286,
+      "settlements": 3
+    },
+    "status": "PASS"
+  },
+  {
+    "seed": 42,
+    "start": {
+      "population": 49,
+      "animals": 292,
+      "settlements": 0
+    },
+    "end": {
+      "tick": 120,
+      "population": 49,
+      "animals": 284,
+      "settlements": 3
+    },
+    "status": "PASS"
+  },
+  {
+    "seed": 127,
+    "start": {
+      "population": 49,
+      "animals": 292,
+      "settlements": 0
+    },
+    "end": {
+      "tick": 120,
+      "population": 49,
+      "animals": 286,
+      "settlements": 3
+    },
+    "status": "PASS"
+  }
+]
