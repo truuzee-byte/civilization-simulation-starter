@@ -1,0 +1,12 @@
+{
+  "humans": 49,
+  "animals": {
+    "deer": 70,
+    "rabbit": 95,
+    "goat": 36,
+    "cow": 24,
+    "horse": 34,
+    "wolf": 24,
+    "bear": 9
+  }
+}
